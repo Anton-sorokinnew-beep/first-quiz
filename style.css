@@ -321,3 +321,7 @@ dialog::backdrop{background:#00182599}
  .door{padding-inline:22px}
  .door .primary,.create{font-size:16px}
 }
+.remoteMain .refresh{padding:10px 14px;min-height:44px;color:#fff4d8;background:#082b3d96;border:1px solid #ffffff50;border-radius:14px}
+.remoteMain .refresh:hover{background:#125060}
+.remoteMain p:last-of-type{max-width:345px}
+@media(max-height:820px){.remoteMain:has(.refresh) .goat{display:none}}
