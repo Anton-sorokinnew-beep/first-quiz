@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 54" stroke="#124637" stroke-width="3" stroke-linejoin="round">
+ <defs><g id="leaf"><path fill="#168356" d="M64 39Q55 28 51 9Q39 17 23 3Q21 15 4 17Q18 20 17 35Q32 26 40 44Q46 35 64 39Z"/><path d="M60 37L24 19"/></g></defs>
+ <use href="#leaf"/><use href="#leaf" transform="translate(130 0) scale(-1 1)"/>
+ <g fill="#e7473d" stroke="#a7242f"><circle cx="54" cy="34" r="12"/><circle cx="77" cy="35" r="12"/><circle cx="66" cy="20" r="13"/></g>
+ <path d="M48 30l2-2m10-11 3-3m9 17 2-1" stroke="#ffce9d" stroke-linecap="round" stroke-width="4"/>
+</svg>
