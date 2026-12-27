@@ -352,3 +352,40 @@ dialog.qr-viewer{position:fixed;inset:0;margin:0;padding:0;width:100%;height:100
 .remoteMain .refresh:hover{background:#125060}
 .remoteMain p:last-of-type{max-width:345px}
 @media(max-height:820px){.remoteMain:has(.refresh) .goat{display:none}}
+
+/* Each question shows one square of the 5 × 5 picture sheet. */
+.picture{display:block;position:relative;overflow:hidden;aspect-ratio:1;border-radius:20px;box-shadow:0 0 0 3px #ffdf91,0 8px 20px #021f3445;background:#0a433d;isolation:isolate;flex-shrink:0}
+.picture>span{position:absolute;inset:0;background:url(./picture-quiz-v1.jpg) no-repeat;background-size:500% 500%}
+.live.illustrated{display:grid;grid-template-columns:minmax(0,44%) minmax(0,1fr);gap:clamp(20px,2.2vw,40px);padding:clamp(22px,2.2vw,40px)}
+.illustrated .picture{width:min(100%,54svh,480px);justify-self:center}
+.caption{display:flex;flex-direction:column;align-items:center;gap:clamp(12px,2svh,24px);min-width:0}
+.caption h2{font-size:clamp(23px,2.3vw,40px);line-height:1.15;text-wrap:balance}
+.caption .tag{font-size:clamp(16px,1.35vw,22px);padding:7px 12px}
+.caption .answer-text,.caption .signal strong{font-size:clamp(28px,3vw,50px)}
+.caption .decide{flex-wrap:wrap;justify-content:center;gap:8px}
+.caption .decide button{padding:0 10px;font-size:clamp(14px,1.12vw,18px);min-height:48px;gap:5px}
+.preview{display:flex;align-items:center;gap:16px;margin:12px 0}
+.preview .picture{width:88px;border-radius:12px;box-shadow:0 0 0 2px #ebc977}
+.preview .plain{font-size:14px;color:var(--pine)}
+.with-photo .remoteMain{gap:9px;padding:12px 0 0}
+.with-photo .picture{width:min(64vw,31svh,310px);margin-bottom:6px}
+.with-photo .remoteMain h1{font-size:clamp(20px,3.3svh,30px)}
+.with-photo .remoteMain p{font-size:clamp(15px,2.2svh,20px);line-height:1.22;text-wrap:balance}
+.with-photo #buzz{width:clamp(114px,min(53vw,23svh),230px);margin:10px 0 20px;font-size:clamp(20px,3.5svh,32px)}
+.with-photo #buzz svg{height:28%;width:28%}
+@media(max-width:680px){
+  .live.illustrated{grid-template-columns:100%;padding:22px 16px}
+  .illustrated .picture{width:min(72vw,32svh,290px)}
+}
+@media(max-height:700px){
+  .with-photo .picture{width:min(56vw,26svh)}
+  .with-photo .identity{padding:7px 14px;font-size:16px}
+  .with-photo .remoteMain{gap:5px}
+  .with-photo #buzz{width:max(110px,21svh);margin:9px 0 22px}
+}
+@media(orientation:landscape) and (max-height:520px){
+  .with-photo .remoteMain{display:grid;grid-template-columns:42% 1fr;justify-items:center}
+  .with-photo .picture{grid-column:1;grid-row:1/6;width:min(100%,45svh)}
+  .with-photo #buzz{width:100%;border-radius:24px;aspect-ratio:auto;min-height:54px}
+  .with-photo #buzz svg{display:none}
+}
