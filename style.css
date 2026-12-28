@@ -376,7 +376,10 @@ dialog.qr-viewer{position:fixed;inset:0;margin:0;padding:0;width:100%;height:100
 
 /* Снимки на новогодней гирлянде */
 .lobby{--print:min(10.3vw,15svh,148px);--sag:clamp(28px,3.8vw,60px)}
-.lobby #app{padding-top:calc(var(--print) * 1.12 + var(--sag) + 22px);padding-bottom:clamp(40px,7svh,100px)}
+.lobby #app{padding-top:calc(var(--print) * 1.12 + var(--sag) + 50px);padding-bottom:clamp(40px,7svh,100px)}
+@media(min-width:761px){
+ .lobby #app:has(.resume){padding-bottom:clamp(22px,3.8svh,70px)}
+}
 .lobby .heroArt .buddies{width:min(100%,65svh,580px)}
 .garland{position:absolute;inset:1px 0 auto;height:var(--sag);z-index:1;pointer-events:none}
 .garland svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
