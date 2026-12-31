@@ -26,6 +26,8 @@
 .preview{display:flex;align-items:center;gap:16px;margin:12px 0}
 .preview .picture{width:88px;border-radius:12px;box-shadow:0 0 0 2px #ebc977}
 .preview .plain{font-size:14px;color:var(--pine)}
+.preview strong{display:block;font-size:14px}
+.preview .plain{padding:0;gap:4px;min-height:36px}
 @media(max-width:680px){
   .live.illustrated{grid-template-columns:100%;padding:22px 16px}
   .illustrated .picture{width:min(72vw,32svh,290px)}
